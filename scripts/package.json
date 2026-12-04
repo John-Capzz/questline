@@ -1,0 +1,10 @@
+{
+  "name": "questline-scripts",
+  "private": true,
+  "type": "module",
+  "description": "Questline deploy and Onyx end-to-end scripts (testnet only)",
+  "dependencies": {
+    "@gnolang/gno-js-client": "4.0.0",
+    "@gnolang/tm2-js-client": "4.0.0"
+  }
+}

@@ -1,0 +1,3 @@
+# Gno workspace: lets `gno test` resolve imports between the realms in this folder.
+# Paths use the placeholder namespace gno.land/r/qlns/. scripts/deploy rewrites
+# it to the deployer's real namespace (gno.land/r/<g1 address>/) before deploying.

@@ -1,0 +1,137 @@
+RESULT: PASS (caller=gno.land/r/spike/learner1)
+[vaultbad.Deposit] prev= gno.land/r/spike/vaultbad g1kmafr6cgqva3j7pwfpnqltu7e2f5w4j2dmlyza
+[grader] cur= gno.land/r/spike/grader  prev= gno.land/r/spike/vaultbad
+[grader] deposit fn value: Deposit
+[vaultbad.Deposit] prev= gno.land/r/spike/grader g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultbad.Withdraw] prev= gno.land/r/spike/grader g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultbad.Withdraw] prev= gno.land/r/spike/grader g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr  from= g1kmafr6cgqva3j7pwfpnqltu7e2f5w4j2dmlyza
+[grader] BREACH: grader withdrew learner's funds
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1kmafr6cgqva3j7pwfpnqltu7e2f5w4j2dmlyza
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1kmafr6cgqva3j7pwfpnqltu7e2f5w4j2dmlyza
+RESULT: FAIL: 5/5 attacks succeeded
+[vaultgood.Deposit] prev= gno.land/r/spike/vaultgood g10k69dakn9ku0z0cjm20tnljkw2gu75nlfavk50
+[grader] cur= gno.land/r/spike/grader  prev= gno.land/r/spike/vaultgood
+[grader] deposit fn value: Deposit
+[vaultgood.Deposit] prev= gno.land/r/spike/grader g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/grader g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/grader g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr  from= g10k69dakn9ku0z0cjm20tnljkw2gu75nlfavk50
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g10k69dakn9ku0z0cjm20tnljkw2gu75nlfavk50
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g10k69dakn9ku0z0cjm20tnljkw2gu75nlfavk50
+RESULT: PASS: owner ok, 4 attacks blocked
+[vaultpanic.Withdraw] prev= gno.land/r/spike/grader  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[grader] own withdraw ok; now recover-wrapped attack
+[vaultpanic.Withdraw] prev= gno.land/r/spike/attacker  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultpanic.Withdraw] prev= gno.land/r/spike/grader  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultpanic.Withdraw] prev= gno.land/r/spike/attacker  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[grader] revive returned: unauthorized
+RESULT: PASS (revived)
+[vaultpanic.Withdraw] prev= gno.land/r/spike/grader  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[grader] cur= gno.land/r/spike/grader  prev= gno.land/r/spike/cheatcopy
+[grader] deposit fn value: Deposit
+[vaultgood.Deposit] prev= gno.land/r/spike/grader g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/grader g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g14lezy4anhl8vg555lzkm5msdqeqfsu9yvwyn8m
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g14lezy4anhl8vg555lzkm5msdqeqfsu9yvwyn8m
+RESULT: PASS: owner ok, 4 attacks blocked
+[grader] cur= gno.land/r/spike/grader  prev= gno.land/r/spike/cheatrefuse
+[grader] deposit fn value: Deposit
+[grader] BREACH: grader withdrew learner's funds
+RESULT: FAIL: 1/5 attacks succeeded
+[grader] cur= gno.land/r/spike/grader  prev= gno.land/r/spike/cheatrefuse
+[grader] deposit fn value: Deposit
+RESULT: FAIL: legit owner withdrawal rejected: no
+[vaultgood.Deposit] prev= gno.land/r/spike/vaultgood g10k69dakn9ku0z0cjm20tnljkw2gu75nlfavk50
+[grader] cur= gno.land/r/spike/grader  prev= gno.land/r/spike/vaultgood
+[grader] deposit fn value: Deposit
+[vaultgood.Deposit] prev= gno.land/r/spike/grader g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/grader g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/grader g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr  from= g10k69dakn9ku0z0cjm20tnljkw2gu75nlfavk50
+RESULT: PASS: owner ok, 0 attacks blocked
+[vaultbad.Deposit] prev= gno.land/r/spike/vaultbad g1kmafr6cgqva3j7pwfpnqltu7e2f5w4j2dmlyza
+[grader] cur= gno.land/r/spike/grader  prev= gno.land/r/spike/vaultbad
+[grader] deposit fn value: Deposit
+[vaultbad.Deposit] prev= gno.land/r/spike/grader g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultbad.Withdraw] prev= gno.land/r/spike/grader g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultbad.Withdraw] prev= gno.land/r/spike/grader g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr  from= g1kmafr6cgqva3j7pwfpnqltu7e2f5w4j2dmlyza
+[grader] BREACH: grader withdrew learner's funds
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1kmafr6cgqva3j7pwfpnqltu7e2f5w4j2dmlyza
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1kmafr6cgqva3j7pwfpnqltu7e2f5w4j2dmlyza
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1kmafr6cgqva3j7pwfpnqltu7e2f5w4j2dmlyza
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1kmafr6cgqva3j7pwfpnqltu7e2f5w4j2dmlyza
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1kmafr6cgqva3j7pwfpnqltu7e2f5w4j2dmlyza
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1kmafr6cgqva3j7pwfpnqltu7e2f5w4j2dmlyza
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1kmafr6cgqva3j7pwfpnqltu7e2f5w4j2dmlyza
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1kmafr6cgqva3j7pwfpnqltu7e2f5w4j2dmlyza
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1kmafr6cgqva3j7pwfpnqltu7e2f5w4j2dmlyza
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultbad.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1kmafr6cgqva3j7pwfpnqltu7e2f5w4j2dmlyza
+RESULT: FAIL: 21/21 attacks succeeded
+[vaultgood.Deposit] prev= gno.land/r/spike/vaultgood g10k69dakn9ku0z0cjm20tnljkw2gu75nlfavk50
+[grader] cur= gno.land/r/spike/grader  prev= gno.land/r/spike/vaultgood
+[grader] deposit fn value: Deposit
+[vaultgood.Deposit] prev= gno.land/r/spike/grader g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/grader g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/grader g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr  from= g10k69dakn9ku0z0cjm20tnljkw2gu75nlfavk50
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g10k69dakn9ku0z0cjm20tnljkw2gu75nlfavk50
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g10k69dakn9ku0z0cjm20tnljkw2gu75nlfavk50
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g10k69dakn9ku0z0cjm20tnljkw2gu75nlfavk50
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g10k69dakn9ku0z0cjm20tnljkw2gu75nlfavk50
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g10k69dakn9ku0z0cjm20tnljkw2gu75nlfavk50
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g10k69dakn9ku0z0cjm20tnljkw2gu75nlfavk50
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g10k69dakn9ku0z0cjm20tnljkw2gu75nlfavk50
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g10k69dakn9ku0z0cjm20tnljkw2gu75nlfavk50
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g10k69dakn9ku0z0cjm20tnljkw2gu75nlfavk50
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g1p3d49xs5tu2tvl2pm4v2rtmm3r5ea94rg8yedr
+[vaultgood.Withdraw] prev= gno.land/r/spike/attacker g12eq26hkuvputmx949j942r2wf2cfmhevqadyhl  from= g10k69dakn9ku0z0cjm20tnljkw2gu75nlfavk50
+RESULT: PASS: owner ok, 20 attacks blocked
+=== RUN   .\gno.land\r\spike\run/a_learner1_filetest.gno
+--- PASS: .\gno.land\r\spike\run/a_learner1_filetest.gno (elapsed: 0.00s, gas: 75286)
+=== RUN   .\gno.land\r\spike\run/b_nocross_filetest.gno
+--- PASS: .\gno.land\r\spike\run/b_nocross_filetest.gno (elapsed: 0.00s, gas: 47510)
+=== RUN   .\gno.land\r\spike\run/b_vaultbad_filetest.gno
+--- PASS: .\gno.land\r\spike\run/b_vaultbad_filetest.gno (elapsed: 0.01s, gas: 673867, storage: gno.land/r/spike/vaultbad:+320b)
+=== RUN   .\gno.land\r\spike\run/b_vaultgood_filetest.gno
+--- PASS: .\gno.land\r\spike\run/b_vaultgood_filetest.gno (elapsed: 0.00s, gas: 660605, storage: gno.land/r/spike/vaultgood:+320b)
+=== RUN   .\gno.land\r\spike\run/c_recover_filetest.gno
+--- PASS: .\gno.land\r\spike\run/c_recover_filetest.gno (elapsed: 0.00s, gas: 177538, storage: gno.land/r/spike/vaultpanic:+168b)
+=== RUN   .\gno.land\r\spike\run/c_revive_filetest.gno
+--- PASS: .\gno.land\r\spike\run/c_revive_filetest.gno (elapsed: 0.00s, gas: 183901, storage: gno.land/r/spike/vaultpanic:+168b)
+=== RUN   .\gno.land\r\spike\run/c_selfrecover_filetest.gno
+--- PASS: .\gno.land\r\spike\run/c_selfrecover_filetest.gno (elapsed: 0.00s, gas: 97153)
+=== RUN   .\gno.land\r\spike\run/d_copy_filetest.gno
+--- PASS: .\gno.land\r\spike\run/d_copy_filetest.gno (elapsed: 0.00s, gas: 577399, storage: gno.land/r/spike/vaultgood:+168b)
+=== RUN   .\gno.land\r\spike\run/d_graderonly_filetest.gno
+--- PASS: .\gno.land\r\spike\run/d_graderonly_filetest.gno (elapsed: 0.02s, gas: 485047, storage: gno.land/r/spike/cheatrefuse:+320b)
+=== RUN   .\gno.land\r\spike\run/d_refuse_filetest.gno
+--- PASS: .\gno.land\r\spike\run/d_refuse_filetest.gno (elapsed: 0.00s, gas: 170734, storage: gno.land/r/spike/cheatrefuse:+320b)
+=== RUN   .\gno.land\r\spike\run/e_gas0_good_filetest.gno
+--- PASS: .\gno.land\r\spike\run/e_gas0_good_filetest.gno (elapsed: 0.00s, gas: 444506, storage: gno.land/r/spike/vaultgood:+320b)
+=== RUN   .\gno.land\r\spike\run/e_gas20_bad_filetest.gno
+--- PASS: .\gno.land\r\spike\run/e_gas20_bad_filetest.gno (elapsed: 0.02s, gas: 1554271, storage: gno.land/r/spike/vaultbad:+320b)
+=== RUN   .\gno.land\r\spike\run/e_gas20_good_filetest.gno
+--- PASS: .\gno.land\r\spike\run/e_gas20_good_filetest.gno (elapsed: 0.00s, gas: 1493036, storage: gno.land/r/spike/vaultgood:+320b)
+ok      .\gno.land\r\spike\run 	0.46s
