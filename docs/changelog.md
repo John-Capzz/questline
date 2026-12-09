@@ -2,6 +2,11 @@
 
 ## 2026-12-09
 
+- **Web app (first testable version)** in `web/`: Next.js 16.5, landing page, `/build` journey (practice key, 3 quests, chain results, Quest Guide), `/api/drip`, `/api/guide` (Groq → Gemini → offline hints).
+- **Deployed to Vercel:** https://questline-chi-one.vercel.app. A full journey passes there in a headless browser.
+- Fixed: packages must list files in name order (`has unsorted files`).
+- Guide prompt tightened after it suggested code that wouldn't compile (fmt, string-keyed map).
+
 - Founder funded the testnet keys and added free Groq and Gemini keys (decision D9 replaces the paid Claude guide).
 - Added `scripts/check-setup.mjs`, `scripts/deploy.mjs`, `scripts/e2e-onyx.mjs`.
 - **Deployed** voterb, pollref and questline to Onyx (cost 2.5 GNOT).

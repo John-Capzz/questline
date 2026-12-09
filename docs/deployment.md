@@ -1,6 +1,6 @@
 # Deployment
 
-Status: **Realms deployed to Onyx (9 Dec 2026). Web app not deployed.**
+Status: **Realms deployed to Onyx (9 Dec 2026). Web app deployed to Vercel (9 Dec 2026): https://questline-chi-one.vercel.app**
 
 | Realm | Path | Deploy tx |
 | --- | --- | --- |
@@ -48,7 +48,11 @@ Manual steps the script follows:
 
 ## Web app
 
-The plan is Vercel (decision D5):
+Deployed on Vercel (decision D5), project `questline` under the founder's account, root directory `web/`.
+
+- Redeploy: `cd web && npx vercel deploy --prod --yes`.
+- Env vars set in Vercel (production and preview): `NEXT_PUBLIC_GNO_RPC`, `NEXT_PUBLIC_GNO_CHAIN_ID`, `NEXT_PUBLIC_QUESTLINE_NS`, `QUESTLINE_DRIP_AMOUNT_UGNOT`, `QUESTLINE_DRIP_MNEMONIC`, `GROQ_API_KEY`, `GEMINI_API_KEY`. The deployer key is **not** on Vercel.
+- Before each deploy:
 
 - set the environment variables in the Vercel project settings;
 - `npm run build` must pass before each deploy.

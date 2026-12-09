@@ -12,3 +12,6 @@ coverage/
 playwright-report/
 test-results/
 .DS_Store
+
+# web app local artifacts
+web/.journey-shots/

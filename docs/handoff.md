@@ -1,5 +1,21 @@
 # Session handoff
 
+## Session: 9 Dec 2026 (later), first web app live
+
+### Completed and verified
+
+- `web/` Next.js app built and deployed: https://questline-chi-one.vercel.app (Vercel project `questline`).
+- Full journey passes in headless Chromium against production in 58 s (`web/scripts/browser-journey.mjs`).
+- Browser key generation and `deployPackage` now verified in a real browser (closes the last Phase 2 unknown).
+
+### Known gaps (next)
+
+- Code editor is a plain textarea (CodeMirror planned).
+- Landing page is simple; brand illustration, guide character and motion not done (Phase 3).
+- Drip route has only in-memory rate limits; concurrent top-ups could collide on the drip key's sequence number.
+- No Vitest unit tests yet; no mobile-width check yet.
+- Each browser test run spends ~3 GNOT from the drip key (drip ≈ 185 GNOT left).
+
 ## Session: 9 Dec 2026, Phase 2 complete
 
 ### Completed and verified

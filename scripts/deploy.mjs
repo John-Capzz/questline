@@ -47,7 +47,9 @@ export function readPackage(dir, path, ns) {
       let body = readFileSync(join(dir, name), "utf8").replaceAll("r/qlns/", `r/${ns}/`);
       if (name === "gnomod.toml") body = body.replace(/^module = ".*"$/m, `module = "${path}"`);
       return { name, body };
-    });
+    })
+    // The chain rejects a package whose files aren't sorted by name ("has unsorted files").
+    .sort((a, b) => (a.name < b.name ? -1 : 1));
   const pkgName = files.find((f) => f.name.endsWith(".gno")).body.match(/^package (\w+)/m)[1];
   return { name: pkgName, path, files };
 }

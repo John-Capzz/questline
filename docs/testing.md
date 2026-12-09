@@ -48,6 +48,7 @@ Test fixtures `pollfixed`, `pollonce`, `pollpanic` are generated from the starte
 | Date | Suite | Result | Notes |
 | --- | --- | --- | --- |
 | 1 Dec 2026 | research grading spike (13 filetests, gno v1.8.0) | 13/13 pass | `research/gno-grading-spike/run_verify.log` |
+| 9 Dec 2026 | Browser journey (`web/scripts/browser-journey.mjs`, headless Chromium) against https://questline-chi-one.vercel.app | pass | Key → top-up → vote → Quest 1 → edit code → deploy → live after ~35 s → Register → Prove PASS, in 58 s. Same run locally also passed. First local run failed: the browser sent package files unsorted (chain error `has unsorted files`); fixed |
 | 9 Dec 2026 | Onyx end-to-end journey (`scripts/e2e-onyx.mjs`) | pass | New key → drip → vote → CompleteExplore → deploy app → Register → Prove = PASS (6/6 checks) → Progress verified. Learner spent 1.77 GNOT. Two earlier runs failed on my side (drip gas limit too low; a local DNS blip), fixed in the script. Hashes in `deployments/onyx.json` |
 | 9 Dec 2026 | `scripts/check-setup.mjs` | pass | Both keys funded (200 GNOT each); Groq `openai/gpt-oss-120b` and Gemini `gemini-flash-lite-latest` answered; `gemini-flash-latest` returned 503 |
 | 4 Dec 2026 | realm filetests z1–z5 (gno v1.8.0, commit fc79041) | 5/5 pass | Gas for the whole z1 journey: 4.7M. Storage added: learner app ~3.0 KB, questline ~2.5 KB, pollref 183 B |
