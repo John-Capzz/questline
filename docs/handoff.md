@@ -1,5 +1,30 @@
 # Session handoff
 
+## Session: 9 Dec 2026, Phase 2 complete
+
+### Completed and verified
+
+- Keys funded by the founder; free Groq and Gemini keys added and tested (`scripts/check-setup.mjs`).
+- Realms **deployed** to Onyx under `gno.land/r/g16hx9qj9jrhjekwagl937txl7ensh3rkyc7kjzd/` (see `docs/deployment.md`).
+- A full learner journey **passed on Onyx** (`scripts/e2e-onyx.mjs`); measurements in `docs/gno-integration.md`.
+
+### Balances after this session (testnet)
+
+- Deployer ~197.5 GNOT; drip ~192 GNOT (three journey runs, two of which stopped early).
+
+### Next steps (Phase 3–4)
+
+1. Next.js app in `web/`: landing, practice key (createRandom + `/api/drip`), Quest 1–3 screens reading `Progress` from the chain.
+2. `/api/guide`: Groq → Gemini → offline hints; say which source answered.
+3. Quest content files in `content/quests/`.
+4. Decode tx result data in the UI (returned errors are not tx failures). Show a ~35 s "going live" wait after deploy.
+5. Confirm in a real browser that `GnoWallet.createRandom` and `deployPackage` work (verified in Node only).
+
+### Founder to-dos
+
+- Vercel account (Continue with GitHub, Hobby) before ~13 Dec.
+- 2–3 testers for 13–15 Dec; time for the demo video 15–17 Dec.
+
 ## Session: 4 Dec 2026, Phase 2 (in progress)
 
 ### Completed
@@ -22,9 +47,11 @@
 
 ### Blockers (founder)
 
-1. Two funded **testnet** keys (deployer, drip): send only the `g1…` addresses; put the mnemonics in `.env.local` (template: `.env.example`).
-2. `ANTHROPIC_API_KEY` in `.env.local`, with a spend limit.
-3. Public GitHub repo; Vercel account (needed ~13 Dec).
+1. **Fund the testnet keys** at faucet.gno.land (Onyx). Keys were created 4 Dec by `scripts/create-keys.mjs` (phrases only in `.env.local`):
+    - deployer `g16hx9qj9jrhjekwagl937txl7ensh3rkyc7kjzd`
+    - drip `g1fwszylflp22canud88kl8tm8hgyxlrcm4fjsvz`
+2. Free `GROQ_API_KEY` and `GEMINI_API_KEY` in `.env.local` (decision D9, 9 Dec: no paid API). Never enable billing on those accounts.
+3. Vercel account (needed ~13 Dec). GitHub repo done: https://github.com/John-Capzz/questline (public; first push 4 Dec).
 
 ### Next steps
 

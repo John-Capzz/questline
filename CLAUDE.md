@@ -1,6 +1,6 @@
 # Questline — guide for AI agents and developers
 
-**Status: Phase 2 (technical proof). Plan approved 4 Dec 2026. Realms implemented and passing local filetests; nothing deployed; no web app yet.** Check `docs/handoff.md` before starting any work.
+**Status: Phase 2 done (9 Dec 2026). Realms deployed to Onyx and a full learner journey verified there. No web app yet.** Check `docs/handoff.md` before starting any work.
 
 ## What Questline is
 
@@ -28,7 +28,7 @@ This is a Gnome Tavern Hackathon entry. The deadline is **18 Dec 2026, 01:00 UTC
 - **Web app:** Next.js (App Router) and TypeScript. Tailwind CSS v4 with CSS-variable design tokens. CodeMirror 6 for the editor.
 - **Chain access:** `@gnolang/gno-js-client` 4.0.0. Connect with `await GnoJSONRPCProvider.create(rpcUrl)`; the constructor is not public in v4.
 - **Server routes (Next.js route handlers):**
-    - `/api/guide`: Claude via `@anthropic-ai/sdk`, default model `claude-opus-5-5`.
+    - `/api/guide`: free-tier LLMs, Groq first, then Gemini, then offline hints (decision D9).
     - `/api/drip`: tops up practice keys with testnet coins.
 - **Realms:** Gno `v1.8.0`, the version Onyx and mainnet run.
 - **Tests:**
@@ -62,6 +62,9 @@ Toolchain (installed 4 Dec 2026, outside the repo):
 | --- | --- |
 | Realm tests | `bash scripts/test-realms.sh` (add `-v` for output) |
 | Update expected test output | `bash scripts/test-realms.sh -update-golden-tests`, then review `git diff realms/` |
+| Check keys and AI providers | `node --env-file=.env.local scripts/check-setup.mjs` (run inside `scripts/` deps: `npm ci --prefix scripts`) |
+| Deploy realms to Onyx | `node --env-file=.env.local scripts/deploy.mjs` (dry run), then add `--send` |
+| Real journey on Onyx | `node --env-file=.env.local scripts/e2e-onyx.mjs` (spends ~2 GNOT from the drip key) |
 | Regenerate fixtures | `node realms/make-fixture.mjs` (the test script does this) |
 
 Windows note: gno v1.8.0 can't resolve imports through `gnowork.toml` on Windows, so the test script copies realms into `gno-src/examples`.
@@ -74,6 +77,7 @@ Windows note: gno v1.8.0 can't resolve imports through `gnowork.toml` on Windows
 - **No dynamic imports.** A realm can only call realms it imports at compile time, or functions handed to it.
 - **Storage.** Costs 100 ugnot per byte (verified live). Keep state small and use `avl.Tree` for collections. In v1.8.0, `avl.Tree.Get` returns one value (nil if absent).
 - **Filetests.** `// PKGPATH:` must be the file's first line. Simulate a user signing with `testing.SetRealm(testing.NewUserRealm(addr))`. A package's name must match its last path element.
+- **Transactions (measured on Onyx).** Always pass an explicit fee: gno-js-client defaults to 60,000 gas, far too low. A new realm is callable ~35 s after deploy. A returned `error` does not fail the tx: decode the result data.
 - **Ownership.** Only the owner of `gno.land/r/<address>/` can deploy there, so a realm's path identifies its owner. Never use `chain/runtime/unsafe` beside a `cur realm` parameter.
 
 ## Security rules

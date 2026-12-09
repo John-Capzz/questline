@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-09
+
+- Founder funded the testnet keys and added free Groq and Gemini keys (decision D9 replaces the paid Claude guide).
+- Added `scripts/check-setup.mjs`, `scripts/deploy.mjs`, `scripts/e2e-onyx.mjs`.
+- **Deployed** voterb, pollref and questline to Onyx (cost 2.5 GNOT).
+- **Verified on Onyx:** a full learner journey passes; realms become callable ~33–36 s after deploy; a journey costs a learner 1.77 GNOT; returned errors come back as tx data, not tx failures.
+- Drip amount set to 3 GNOT.
+
 ## 2026-12-04
 
 - Founder approved the plan; decisions D2–D7 accepted.

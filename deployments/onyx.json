@@ -1,0 +1,298 @@
+[
+  {
+    "at": "2026-12-09T07:35:25.054Z",
+    "chain": "onyx-1",
+    "action": "deploy",
+    "path": "gno.land/r/g16hx9qj9jrhjekwagl937txl7ensh3rkyc7kjzd/voterb",
+    "hash": "A2DC4BDE36B849BB0BBBB2161871AAA34E9AE07339EBFE2D4E298CAAE9D3FC85",
+    "height": "1729955",
+    "gasUsed": 3483344,
+    "note": "recorded by hand: script stopped on a wrong readiness check"
+  },
+  {
+    "at": "2026-12-09T07:36:07.836Z",
+    "chain": "onyx-1",
+    "action": "deploy",
+    "path": "gno.land/r/g16hx9qj9jrhjekwagl937txl7ensh3rkyc7kjzd/pollref",
+    "hash": "F81E835334EB2F44F61F09BCD5C5B214539D3AC375C3DCF46143D92F8316B724",
+    "height": "1730014",
+    "gasUsed": "4728277",
+    "gasWanted": "30000000",
+    "callableAfterMs": 32732
+  },
+  {
+    "at": "2026-12-09T07:36:42.327Z",
+    "chain": "onyx-1",
+    "action": "deploy",
+    "path": "gno.land/r/g16hx9qj9jrhjekwagl937txl7ensh3rkyc7kjzd/questline",
+    "hash": "A6564B27615A3A237F874BBF498BD2F42EC95F5F32AB30D0C5D1A96ED4892539",
+    "height": "1730024",
+    "gasUsed": "13608697",
+    "gasWanted": "30000000",
+    "callableAfterMs": 32825
+  },
+  {
+    "at": "2026-12-09T07:36:58.943Z",
+    "chain": "onyx-1",
+    "action": "e2e",
+    "learner": "g1mkk5w28jxn8hn3et8c57fafeuuav8qa4c5fj3f",
+    "app": "gno.land/r/g1mkk5w28jxn8hn3et8c57fafeuuav8qa4c5fj3f/poll",
+    "spentUgnot": 2000000,
+    "steps": [
+      {
+        "label": "drip 2 GNOT",
+        "ok": false,
+        "error": "--= Error =--\nData: std.OutOfGasError{abciError:std.abciError{}}\nMsg Traces:\n    0  /gnoroot/tm2/pkg/std/errors.go:122 - gas used (311659) exceeds tx's gas wanted (100000) during operation: DepthSet; simulate with consensus maximum (3000000000) to get real transaction usage\nStack Trace:\n    0  /gnoroot/tm2/pkg/errors/errors.go:93\n    1  /gnoroot/tm2/pkg/std/errors.go:122\n    2  /gnoroot/tm2/pkg/sdk/auth/ante.go:107\n    3  /usr/local/go/src/runtime/panic.go:783\n    4  /gnoroot/tm2/pkg/store/types/gas.go:227\n    5  /gnoroot/tm2/pkg/store/types/gas.go:83\n    6  /gnoroot/tm2/pkg/store/cache/store.go:192\n    7  /gnoroot/tm2/pkg/sdk/auth/keeper.go:107\n    8  /gnoroot/tm2/pkg/sdk/bank/keeper.go:256\n    9  /gnoroot/tm2/pkg/sdk/bank/keeper.go:404\n   10  /gnoroot/tm2/pkg/sdk/bank/keeper.go:316\n... 23 more lines elided"
+      },
+      {
+        "label": "Quest 1: CompleteExplore before voting (should be refused)",
+        "ok": false,
+        "error": "account is not initialized"
+      },
+      {
+        "label": "Quest 1: vote in the Town Square poll",
+        "ok": false,
+        "error": "account is not initialized"
+      },
+      {
+        "label": "Quest 1: CompleteExplore",
+        "ok": false,
+        "error": "account is not initialized"
+      },
+      {
+        "label": "Quest 2: deploy gno.land/r/g1mkk5w28jxn8hn3et8c57fafeuuav8qa4c5fj3f/poll",
+        "ok": false,
+        "error": "account is not initialized"
+      },
+      {
+        "label": "Quest 2: Register",
+        "ok": false,
+        "error": "account is not initialized"
+      },
+      {
+        "label": "Quest 3: Prove",
+        "ok": false,
+        "error": "account is not initialized"
+      },
+      {
+        "label": "read Progress",
+        "ok": true,
+        "result": "(\"{\\\"explored\\\":false,\\\"realm\\\":\\\"\\\",\\\"verified\\\":false,\\\"verifiedAt\\\":0,\\\"lastResult\\\":\\\"\\\",\\\"checks\\\":0}\" string)"
+      }
+    ]
+  },
+  {
+    "at": "2026-12-09T07:37:23.809Z",
+    "chain": "onyx-1",
+    "action": "e2e",
+    "learner": "g1nz99gq8mj735c0wpnvqjm9n9w3gzzn4040v9pd",
+    "app": "gno.land/r/g1nz99gq8mj735c0wpnvqjm9n9w3gzzn4040v9pd/poll",
+    "fundedUgnot": 0,
+    "spentUgnot": 0,
+    "steps": [
+      {
+        "label": "drip 2 GNOT",
+        "ok": false,
+        "error": "gas used (1236792) exceeds tx's gas wanted (1000000) during operation: DepthSet; simulate with consensus maximum (3000000000) to get real transaction usage"
+      },
+      {
+        "label": "Quest 1: CompleteExplore before voting (should be refused)",
+        "ok": false,
+        "error": "account is not initialized"
+      },
+      {
+        "label": "Quest 1: vote in the Town Square poll",
+        "ok": false,
+        "error": "account is not initialized"
+      },
+      {
+        "label": "Quest 1: CompleteExplore",
+        "ok": false,
+        "error": "account is not initialized"
+      },
+      {
+        "label": "Quest 2: deploy gno.land/r/g1nz99gq8mj735c0wpnvqjm9n9w3gzzn4040v9pd/poll",
+        "ok": false,
+        "error": "account is not initialized"
+      },
+      {
+        "label": "Quest 2: Register",
+        "ok": false,
+        "error": "account is not initialized"
+      },
+      {
+        "label": "Quest 3: Prove",
+        "ok": false,
+        "error": "account is not initialized"
+      },
+      {
+        "label": "read Progress",
+        "ok": true,
+        "result": "(\"{\\\"explored\\\":false,\\\"realm\\\":\\\"\\\",\\\"verified\\\":false,\\\"verifiedAt\\\":0,\\\"lastResult\\\":\\\"\\\",\\\"checks\\\":0}\" string)"
+      }
+    ]
+  },
+  {
+    "at": "2026-12-09T07:42:23.380Z",
+    "chain": "onyx-1",
+    "action": "e2e",
+    "learner": "g1fheg4x0jvkzhhhmws0540pa574k8cczvwsek36",
+    "app": "gno.land/r/g1fheg4x0jvkzhhhmws0540pa574k8cczvwsek36/poll",
+    "fundedUgnot": 2000000,
+    "spentUgnot": 1308600,
+    "steps": [
+      {
+        "label": "drip 2 GNOT",
+        "ok": true,
+        "hash": "F5FD213E3C7C7AAF2281F685EAA754D2111CB18D7330BA7A25D9732D2663E492",
+        "height": "1730044",
+        "gasUsed": "1238062",
+        "gasWanted": "10000000",
+        "result": ""
+      },
+      {
+        "label": "Quest 1: CompleteExplore before voting (should be refused)",
+        "ok": true,
+        "hash": "9F422AA0AC3CB4D8F2B9172D68730FADD9896A110D9062EE9D722000F51B3058",
+        "height": "1730045",
+        "gasUsed": "1665450",
+        "gasWanted": "10000000",
+        "result": "(&(struct{(\"the Town Square poll has no vote from you yet\" string)} errors.errorString) *errors.errorString)\n\n"
+      },
+      {
+        "label": "Quest 1: vote in the Town Square poll",
+        "ok": true,
+        "hash": "592330E31ADAD5857114399158F4AC830972BAFE8BD693F6B856A666A6B50316",
+        "height": "1730046",
+        "gasUsed": "2190480",
+        "gasWanted": "10000000",
+        "result": "(undefined)\n\n"
+      },
+      {
+        "label": "Quest 1: CompleteExplore",
+        "ok": true,
+        "hash": "79F3159B8E25408BCDC98754C83589274113FE6E13D692F283F3B3C18CB60C76",
+        "height": "1730047",
+        "gasUsed": "3878251",
+        "gasWanted": "10000000",
+        "result": "(undefined)\n\n"
+      },
+      {
+        "label": "Quest 2: deploy gno.land/r/g1fheg4x0jvkzhhhmws0540pa574k8cczvwsek36/poll",
+        "ok": true,
+        "hash": "46BCBCC060E56123B9850ACE88732C31F6D91ADD148B0FA79776E59E2DC76DC3",
+        "height": "1730048",
+        "gasUsed": "7264067",
+        "gasWanted": "20000000",
+        "result": ""
+      },
+      {
+        "label": "app callable",
+        "ms": -1
+      },
+      {
+        "label": "Quest 2: Register",
+        "ok": false,
+        "error": "request to https://rpc.onyx.testnets.gno.land/ failed, reason: getaddrinfo ENOTFOUND rpc.onyx.testnets.gno.land"
+      },
+      {
+        "label": "Quest 3: Prove",
+        "ok": true,
+        "hash": "A7886912BAC8831CAC8DF49E96DB58016E28DAA03A8AC797D1724A519C9A0B23",
+        "height": "1730121",
+        "gasUsed": "4090655",
+        "gasWanted": "10000000",
+        "result": "(\"FAIL: register this app first (Quest 2)\" string)\n\n"
+      },
+      {
+        "label": "read Progress",
+        "ok": true,
+        "result": "(\"{\\\"explored\\\":true,\\\"realm\\\":\\\"\\\",\\\"verified\\\":false,\\\"verifiedAt\\\":0,\\\"lastResult\\\":\\\"\\\",\\\"checks\\\":0}\" string)"
+      }
+    ]
+  },
+  {
+    "at": "2026-12-09T07:44:11.655Z",
+    "chain": "onyx-1",
+    "action": "e2e",
+    "learner": "g1uthszj0dy5r7vm579shgqs4w9pck6r09c89fp7",
+    "app": "gno.land/r/g1uthszj0dy5r7vm579shgqs4w9pck6r09c89fp7/poll",
+    "fundedUgnot": 2000000,
+    "spentUgnot": 1772100,
+    "steps": [
+      {
+        "label": "drip 2 GNOT",
+        "ok": true,
+        "hash": "5461D6AD61D9AA4983127493799EFE9B220FF3F5AECCC70A83D3EEB1DD73EFBA",
+        "height": "1730134",
+        "gasUsed": "1238062",
+        "gasWanted": "10000000",
+        "result": ""
+      },
+      {
+        "label": "Quest 1: CompleteExplore before voting (should be refused)",
+        "ok": true,
+        "hash": "F756A1A49973A5B620B788223C04ABE7B988C1D6A450E7E5CB2B41F327F0A05C",
+        "height": "1730135",
+        "gasUsed": "1669031",
+        "gasWanted": "10000000",
+        "result": "(&(struct{(\"the Town Square poll has no vote from you yet\" string)} errors.errorString) *errors.errorString)\n\n"
+      },
+      {
+        "label": "Quest 1: vote in the Town Square poll",
+        "ok": true,
+        "hash": "2855C0AED53F77A466A9BE91645C08A70CBC58CD0F6EEEF87CDD7242C04FA3EC",
+        "height": "1730136",
+        "gasUsed": "2196845",
+        "gasWanted": "10000000",
+        "result": "(undefined)\n\n"
+      },
+      {
+        "label": "Quest 1: CompleteExplore",
+        "ok": true,
+        "hash": "A4045132574D57D539E94F526459D646E135A5E7F48B5BD7A097F45AC200E857",
+        "height": "1730137",
+        "gasUsed": "4128922",
+        "gasWanted": "10000000",
+        "result": "(undefined)\n\n"
+      },
+      {
+        "label": "Quest 2: deploy gno.land/r/g1uthszj0dy5r7vm579shgqs4w9pck6r09c89fp7/poll",
+        "ok": true,
+        "hash": "613708D0B03E83914FAAAB3B450F9A3FBC1C1619B97B37F521195D467880D948",
+        "height": "1730138",
+        "gasUsed": "7264067",
+        "gasWanted": "20000000",
+        "result": ""
+      },
+      {
+        "label": "Quest 2: wait until the app is callable",
+        "ok": true,
+        "result": "callable after 36.0s"
+      },
+      {
+        "label": "Quest 2: Register",
+        "ok": true,
+        "hash": "4BADAD206B127CEFE20C980C4AD7334E25F583C4BF7DBA05C7826BAC212B57AE",
+        "height": "1730148",
+        "gasUsed": "5086665",
+        "gasWanted": "10000000",
+        "result": "(undefined)\n\n"
+      },
+      {
+        "label": "Quest 3: Prove",
+        "ok": true,
+        "hash": "9F59284152287FBE80B4517A85893E2AC439E0277C06B9F6D39083108F3F4E4D",
+        "height": "1730149",
+        "gasUsed": "7178478",
+        "gasWanted": "10000000",
+        "result": "(\"PASS\\nok   CreatePoll made poll 0\\nok   vote for a missing option refused\\nok   first vote accepted\\nok   second vote from the same address refused\\nok   a different address could vote\\nok   Tally is [1 1]\\n\" string)\n\n"
+      },
+      {
+        "label": "read Progress",
+        "ok": true,
+        "result": "(\"{\\\"explored\\\":true,\\\"realm\\\":\\\"gno.land/r/g1uthszj0dy5r7vm579shgqs4w9pck6r09c89fp7/poll\\\",\\\"verified\\\":true,\\\"verifiedAt\\\":1730149,\\\"lastResult\\\":\\\"passed\\\",\\\"checks\\\":1}\" string)"
+      }
+    ]
+  }
+]

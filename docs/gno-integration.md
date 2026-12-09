@@ -1,6 +1,6 @@
 # Gno integration
 
-Status: **realms implemented and tested locally (5/5 filetests, 4 Dec 2026); not yet deployed to Onyx.** Facts were checked on 1–4 Dec 2026.
+Status: **realms deployed to Onyx and a full learner journey verified there (9 Dec 2026).** Deployer namespace: `gno.land/r/g16hx9qj9jrhjekwagl937txl7ensh3rkyc7kjzd/`. Facts were checked on 1–4 Dec 2026.
 
 ## Network (verified live 3 Dec 2026)
 
@@ -46,13 +46,29 @@ See `research/gno-grading-spike/`. All 13 filetests pass on v1.8.0.
 - **Panics end the whole transaction.** `recover()` can't catch a panic that crosses a realm boundary, so the starter template returns errors.
 - **Gas is low.** About 52k gas per check, and about 0.45M for setup.
 
-## Not yet verified (Phase 2 must confirm)
+## Phase 2 checks
 
-1. The whole flow on Onyx: deploy reference realms, deploy a learner realm from Node, then call `Prove`.
-2. `deployPackage` from gno-js-client 4.0.0 with a browser-generated key, and the right gas and deposit values for a ~3 KB realm.
+1. **Verified 9 Dec on Onyx.** Whole flow ran end to end (`scripts/e2e-onyx.mjs`): new key, drip, vote, CompleteExplore, deploy learner app, Register, Prove = PASS, Progress `verified: true`. Hashes in `deployments/onyx.json`.
+2. **Verified 9 Dec** with a random key from `GnoWallet.createRandom()` in Node (the browser uses the same library; still to confirm in a browser). Learner app deploy: 7.26M gas. Pass an explicit fee: the client's default `gas_wanted` is 60,000, far too low.
 3. ~~Reading the original signer in `Register`.~~ **No longer needed (4 Dec).** Only the owner of `gno.land/r/<address>/` can deploy there, so `Register` credits the address in the calling realm's path. The Gno security guide also warns against `chain/runtime/unsafe` next to `cur realm`.
-4. The delay before a freshly deployed realm can be called. Journeyman reports about 20 s.
-5. The cost of a drip per user. Target: enough for one deploy plus about 10 calls.
+4. **Verified 9 Dec:** a new realm becomes callable about **33–36 s** after its deploy transaction commits. The UI must show a "your app is going live" wait.
+5. **Verified 9 Dec:** one full journey cost the learner **1.77 GNOT** (mostly storage deposits). Drip set to 3 GNOT, which leaves room to fix and redeploy once.
+
+## Measured on Onyx (9 Dec 2026)
+
+| Action | Gas used | Notes |
+| --- | --- | --- |
+| First transfer to a new account (drip) | 1.24M | needs a gas limit well above 1M |
+| `CompleteExplore` | 1.7–4.1M | |
+| `pollref.Vote` | 2.2M | |
+| Deploy learner app (~3 KB) | 7.26M | |
+| `Register` | 5.1M | |
+| `Prove` (6 checks) | 7.2M | |
+| Deploy `questline` (8.7 KB) | 13.6M | |
+
+Gas price was 1 ugnot per 1,000 gas, so fees are tiny. Storage deposits dominate the cost.
+
+**A returned error does not fail the transaction.** `CompleteExplore` before voting committed successfully, and its data was `(&(struct{("the Town Square poll has no vote from you yet" string)} errors.errorString) *errors.errorString)`. A nil error comes back as `(undefined)`. The web app must decode the result data, not only the transaction status.
 
 ## Verifier checks (Quest 3, in order)
 
